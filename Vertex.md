@@ -1,4 +1,4 @@
-# Vertwx
+# Vertex
 The class Vertex implements node_data and Serializable interfaces.
 
 ### Constructors
