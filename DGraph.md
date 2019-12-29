@@ -18,4 +18,14 @@ connect source vertex and destination vertex, the weight of the edge is w. If sr
 return a collection of all the vertices.      
 ` public Collection<node_data> getV()   `    
 return a collection of a vertex neighbors        
-`public Collection<edge_data> getE(int node_id)`
+`public Collection<edge_data> getE(int node_id)`     
+remove vertex from the graph and all the edges that belong to this vertex   
+`public  node_data removeNode(int key)`    
+remove specific edge    
+`public edge_data removeEdge(int src, int dest)   `   
+
+### Getter And Setter   
+`public int nodeSize()   `   
+`public int edgeSize()  `  
+`public int getMC()  `   
+`public String toString()    `
